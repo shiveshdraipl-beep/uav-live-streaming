@@ -1,0 +1,21 @@
+# Merge these keys into the CURRENT MediaMTX configuration after backing it up.
+# Do not replace paths, RTSP input, FFmpeg hooks, listeners, or the existing
+# camera-to-siyi_h264 publication pipeline with this example.
+authMethod: http
+authHTTPAddress: http://127.0.0.1:8000/api/mediamtx/auth
+authHTTPExclude:
+  # Preserve an existing trusted local publisher. Restrict publish separately
+  # with network controls or explicit auth if any publisher is not trusted.
+  - action: publish
+    path: siyi_h264
+  # Optional API health probing is safe only while the API listener is loopback-only.
+  - action: api
+
+# Optional loopback-only API for the dashboard's MediaMTX process health check.
+# Uncomment only after verifying these settings with the installed MediaMTX version.
+# api: yes
+# apiAddress: 127.0.0.1:9997
+
+# Preserve / verify the existing WebRTC listeners; these values are examples.
+webrtcAddress: 127.0.0.1:8889
+webrtcLocalUDPAddress: :8189

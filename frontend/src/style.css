@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; font-family: "DM Sans", sans-serif; background: #10161a; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; background: #10161a; }
+button, input, select { font: inherit; }
+button { cursor: pointer; }
+.panel { border: 1px solid #29353b; background: #182126; }
+.section-title { margin-bottom: .75rem; border-bottom: 1px solid #29353b; padding-bottom: .65rem; font-family: "Barlow Condensed", sans-serif; font-size: 1.25rem; font-weight: 500; text-transform: uppercase; letter-spacing: .06em; color: white; }
+.eyebrow { margin-bottom: .2rem; font-family: "IBM Plex Mono", monospace; font-size: 9px; text-transform: uppercase; letter-spacing: .2em; color: #8b9ba3; }
+.form-field { width: 100%; border: 1px solid #29353b; background: #10161a; padding: .7rem .75rem; color: white; outline: none; }
+.form-field:focus { border-color: #b8f34a; }
+.form-label { display: block; font-size: .75rem; color: #8b9ba3; }
+.action-button { width: 100%; background: #b8f34a; padding: .75rem; font-family: "IBM Plex Mono", monospace; font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: .12em; color: #10161a; }
+.leaflet-container { z-index: 0; background: #10161a; font-family: "DM Sans", sans-serif; }
+.leaflet-control-attribution { font-size: 9px !important; }
